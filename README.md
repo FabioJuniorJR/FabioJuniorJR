@@ -1,13 +1,12 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=header"/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00bfbf&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+My+Name+is+Fábio+Adriano+Corrêa+de+Oliveira;I'm+23+years+old;I+am+from+Blumenau,+SC;I+am+graduate+in+analysis+and+development;Be+Welcome!+:%29)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00bfbf&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+My+Name+is+Fábio+Adriano+Corrêa+de+Oliveira;I'm+23+years+old;I+am+from+Blumenau,+SC;I+am+graduate+in+analysis+and+development+of+the+systems;Be+Welcome!+:%29)](https://git.io/typing-svg)
 
 <h3 align="left">👩‍💻 About Me</h3>
 
-<p align="left">I currently<br><br>- 🔭 I currently work at SESI
-<br>- 📚 I am currently learning and deepening my knowledge in Java (Spring Boot, JPA, Hibernate), React, Next.js, and database management.
-<br>- ⚡ In my free time, I focus on expanding my skills in Full Stack Development, Machine Learning, and exploring new technologies.</p>
-
+<p align="left">Currently:<br><br>- 🔭 I am studying advanced development with Python and Robotic Process Automation (RPA).
+<br>- 📚 I am studying and deepening my knowledge of Java (Spring Boot, JPA, Hibernate), React, Next.js, and database management.
+<br>- ⚡ In my free time, I focus on expanding my skills in Full Stack development and machine learning, as well as exploring new technologies.</p>
 <h2 align="center"></h2>
 
 <div align="center">
