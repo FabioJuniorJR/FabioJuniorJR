@@ -30,6 +30,8 @@
 ### Main Skills
 
 <div align="left">
+  <img src="https://cdn.simpleicons.org/servicenow/293E40" height="30" alt="ServiceNow logo" />
+  <img src="https://img.shields.io/badge/Blue_Prism-0077B5?style=flat-square&logo=robot-framework&logoColor=white" height="30" alt="Blue Prism logo" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="Java logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="30" alt="Spring logo" />
